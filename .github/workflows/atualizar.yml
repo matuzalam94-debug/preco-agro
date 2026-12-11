@@ -2,6 +2,7 @@ name: Atualizar cotações do boi
 
 on:
   schedule:
+    # 19h e 21h de Brasília (22h e 00h UTC), seg-sex — depois do fechamento do Cepea/Scot
     - cron: "7 22 * * 1-5"
     - cron: "7 0 * * 2-6"
   workflow_dispatch: {}
@@ -20,6 +21,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -r coletor/requirements.txt
       - run: python coletor/coletor.py
+        continue-on-error: true
       - name: Salvar dados no repositório
         run: |
           git config user.name "coletor-bot"
