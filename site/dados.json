@@ -1,0 +1,569 @@
+{
+ "atualizado_em": "2026-12-11T11:52+00:00",
+ "scot": {
+  "fonte": "Scot Consultoria",
+  "data": "2026-12-09",
+  "pracas": [
+   {
+    "praca": "SP Barretos",
+    "uf": "SP",
+    "boi_vista": 391.0,
+    "boi_prazo": 395.0,
+    "vaca_vista": 371.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "SP Araçatuba",
+    "uf": "SP",
+    "boi_vista": 391.0,
+    "boi_prazo": 395.0,
+    "vaca_vista": 371.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "MG Triângulo",
+    "uf": "MG",
+    "boi_vista": 391.0,
+    "boi_prazo": 395.0,
+    "vaca_vista": 371.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "MG B.Horizonte",
+    "uf": "MG",
+    "boi_vista": 391.0,
+    "boi_prazo": 395.0,
+    "vaca_vista": 369.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "MG Norte",
+    "uf": "MG",
+    "boi_vista": 391.0,
+    "boi_prazo": 395.0,
+    "vaca_vista": 361.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "MG Sul",
+    "uf": "MG",
+    "boi_vista": 384.0,
+    "boi_prazo": 388.0,
+    "vaca_vista": 361.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "GO Goiânia",
+    "uf": "GO",
+    "boi_vista": 386.0,
+    "boi_prazo": 390.0,
+    "vaca_vista": 368.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "GO Reg. Sul",
+    "uf": "GO",
+    "boi_vista": 386.0,
+    "boi_prazo": 390.0,
+    "vaca_vista": 368.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "MS Dourados",
+    "uf": "MS",
+    "boi_vista": 386.0,
+    "boi_prazo": 390.0,
+    "vaca_vista": 366.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "MS C. Grande",
+    "uf": "MS",
+    "boi_vista": 386.0,
+    "boi_prazo": 390.0,
+    "vaca_vista": 366.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "MS Três Lagoas",
+    "uf": "MS",
+    "boi_vista": 384.0,
+    "boi_prazo": 388.0,
+    "vaca_vista": 366.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "RS Oeste",
+    "uf": "RS",
+    "boi_vista": 13.0,
+    "boi_prazo": 13.15,
+    "vaca_vista": 11.9,
+    "unidade": "R$/kg"
+   },
+   {
+    "praca": "RS Pelotas",
+    "uf": "RS",
+    "boi_vista": 13.15,
+    "boi_prazo": 13.3,
+    "vaca_vista": 11.9,
+    "unidade": "R$/kg"
+   },
+   {
+    "praca": "BA Sul",
+    "uf": "BA",
+    "boi_vista": 388.0,
+    "boi_prazo": 392.0,
+    "vaca_vista": 366.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "BA Oeste",
+    "uf": "BA",
+    "boi_vista": 391.0,
+    "boi_prazo": 395.0,
+    "vaca_vista": 363.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "MT Norte",
+    "uf": "MT",
+    "boi_vista": 379.0,
+    "boi_prazo": 383.0,
+    "vaca_vista": 351.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "MT Sudoeste",
+    "uf": "MT",
+    "boi_vista": 376.0,
+    "boi_prazo": 380.0,
+    "vaca_vista": 348.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "MT Cuiabá",
+    "uf": "MT",
+    "boi_vista": 380.0,
+    "boi_prazo": 384.0,
+    "vaca_vista": 349.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "MT Sudeste",
+    "uf": "MT",
+    "boi_vista": 376.0,
+    "boi_prazo": 380.0,
+    "vaca_vista": 348.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "PR Noroeste",
+    "uf": "PR",
+    "boi_vista": 397.5,
+    "boi_prazo": 402.0,
+    "vaca_vista": 366.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "SC",
+    "uf": "SC",
+    "boi_vista": 397.5,
+    "boi_prazo": 402.0,
+    "vaca_vista": 366.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "MA Oeste",
+    "uf": "MA",
+    "boi_vista": 390.0,
+    "boi_prazo": 394.0,
+    "vaca_vista": 366.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "Alagoas",
+    "uf": "AL",
+    "boi_vista": 379.0,
+    "boi_prazo": 383.0,
+    "vaca_vista": 358.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "PA Marabá",
+    "uf": "PA",
+    "boi_vista": 389.0,
+    "boi_prazo": 393.0,
+    "vaca_vista": 368.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "PA Redenção",
+    "uf": "PA",
+    "boi_vista": 385.0,
+    "boi_prazo": 389.0,
+    "vaca_vista": 363.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "PA Paragominas",
+    "uf": "PA",
+    "boi_vista": 391.0,
+    "boi_prazo": 395.0,
+    "vaca_vista": 366.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "RO Sudeste",
+    "uf": "RO",
+    "boi_vista": 381.0,
+    "boi_prazo": 385.0,
+    "vaca_vista": 351.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "TO Sul",
+    "uf": "TO",
+    "boi_vista": 390.0,
+    "boi_prazo": 394.0,
+    "vaca_vista": 366.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "TO Norte",
+    "uf": "TO",
+    "boi_vista": 388.0,
+    "boi_prazo": 392.0,
+    "vaca_vista": 369.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "Acre",
+    "uf": "AC",
+    "boi_vista": 358.0,
+    "boi_prazo": 362.0,
+    "vaca_vista": 341.5,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "ES",
+    "uf": "ES",
+    "boi_vista": 393.5,
+    "boi_prazo": 398.0,
+    "vaca_vista": 362.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "RJ",
+    "uf": "RJ",
+    "boi_vista": 398.5,
+    "boi_prazo": 403.0,
+    "vaca_vista": 366.0,
+    "unidade": "R$/@"
+   },
+   {
+    "praca": "Roraima",
+    "uf": "RR",
+    "boi_vista": 368.0,
+    "boi_prazo": 372.0,
+    "vaca_vista": 346.5,
+    "unidade": "R$/@"
+   }
+  ]
+ },
+ "historico": {
+  "SP Barretos": [
+   [
+    "2026-12-09",
+    391.0
+   ]
+  ],
+  "SP Araçatuba": [
+   [
+    "2026-12-09",
+    391.0
+   ]
+  ],
+  "MG Triângulo": [
+   [
+    "2026-12-09",
+    391.0
+   ]
+  ],
+  "MG B.Horizonte": [
+   [
+    "2026-12-09",
+    391.0
+   ]
+  ],
+  "MG Norte": [
+   [
+    "2026-12-09",
+    391.0
+   ]
+  ],
+  "MG Sul": [
+   [
+    "2026-12-09",
+    384.0
+   ]
+  ],
+  "GO Goiânia": [
+   [
+    "2026-12-09",
+    386.0
+   ]
+  ],
+  "GO Reg. Sul": [
+   [
+    "2026-12-09",
+    386.0
+   ]
+  ],
+  "MS Dourados": [
+   [
+    "2026-12-09",
+    386.0
+   ]
+  ],
+  "MS C. Grande": [
+   [
+    "2026-12-09",
+    386.0
+   ]
+  ],
+  "MS Três Lagoas": [
+   [
+    "2026-12-09",
+    384.0
+   ]
+  ],
+  "RS Oeste": [
+   [
+    "2026-12-09",
+    13.0
+   ]
+  ],
+  "RS Pelotas": [
+   [
+    "2026-12-09",
+    13.15
+   ]
+  ],
+  "BA Sul": [
+   [
+    "2026-12-09",
+    388.0
+   ]
+  ],
+  "BA Oeste": [
+   [
+    "2026-12-09",
+    391.0
+   ]
+  ],
+  "MT Norte": [
+   [
+    "2026-12-09",
+    379.0
+   ]
+  ],
+  "MT Sudoeste": [
+   [
+    "2026-12-09",
+    376.0
+   ]
+  ],
+  "MT Cuiabá": [
+   [
+    "2026-12-09",
+    380.0
+   ]
+  ],
+  "MT Sudeste": [
+   [
+    "2026-12-09",
+    376.0
+   ]
+  ],
+  "PR Noroeste": [
+   [
+    "2026-12-09",
+    397.5
+   ]
+  ],
+  "SC": [
+   [
+    "2026-12-09",
+    397.5
+   ]
+  ],
+  "MA Oeste": [
+   [
+    "2026-12-09",
+    390.0
+   ]
+  ],
+  "Alagoas": [
+   [
+    "2026-12-09",
+    379.0
+   ]
+  ],
+  "PA Marabá": [
+   [
+    "2026-12-09",
+    389.0
+   ]
+  ],
+  "PA Redenção": [
+   [
+    "2026-12-09",
+    385.0
+   ]
+  ],
+  "PA Paragominas": [
+   [
+    "2026-12-09",
+    391.0
+   ]
+  ],
+  "RO Sudeste": [
+   [
+    "2026-12-09",
+    381.0
+   ]
+  ],
+  "TO Sul": [
+   [
+    "2026-12-09",
+    390.0
+   ]
+  ],
+  "TO Norte": [
+   [
+    "2026-12-09",
+    388.0
+   ]
+  ],
+  "Acre": [
+   [
+    "2026-12-09",
+    358.0
+   ]
+  ],
+  "ES": [
+   [
+    "2026-12-09",
+    393.5
+   ]
+  ],
+  "RJ": [
+   [
+    "2026-12-09",
+    398.5
+   ]
+  ],
+  "Roraima": [
+   [
+    "2026-12-09",
+    368.0
+   ]
+  ]
+ },
+ "cepea": {
+  "fonte": "Cepea/Esalq",
+  "data": "2026-12-10",
+  "itens": [
+   {
+    "nome": "Indicador Esalq/B3 (SP, à vista)",
+    "uf": "SP",
+    "valor": 396.35,
+    "variacao": 0.14
+   }
+  ]
+ },
+ "datagro": {
+  "fonte": "Datagro",
+  "data": "2026-12-09",
+  "itens": [
+   {
+    "nome": "São Paulo",
+    "uf": "SP",
+    "valor": 397.81,
+    "variacao": null
+   },
+   {
+    "nome": "Paraná",
+    "uf": "PR",
+    "valor": 395.2,
+    "variacao": null
+   },
+   {
+    "nome": "Minas Gerais",
+    "uf": "MG",
+    "valor": 392.18,
+    "variacao": null
+   },
+   {
+    "nome": "Goiás",
+    "uf": "GO",
+    "valor": 388.14,
+    "variacao": null
+   }
+  ]
+ },
+ "imea": {
+  "fonte": "IMEA",
+  "data": "2026-12-10",
+  "itens": [
+   {
+    "nome": "Araputanga",
+    "uf": "MT",
+    "valor": 375.6,
+    "variacao": null
+   },
+   {
+    "nome": "Barra do Garças",
+    "uf": "MT",
+    "valor": 373.1,
+    "variacao": null
+   },
+   {
+    "nome": "Cuiabá",
+    "uf": "MT",
+    "valor": 374.8,
+    "variacao": null
+   },
+   {
+    "nome": "Juara",
+    "uf": "MT",
+    "valor": 370.92,
+    "variacao": null
+   },
+   {
+    "nome": "Matupá",
+    "uf": "MT",
+    "valor": 374.15,
+    "variacao": null
+   },
+   {
+    "nome": "Rondonópolis",
+    "uf": "MT",
+    "valor": 375.07,
+    "variacao": null
+   },
+   {
+    "nome": "Sinop",
+    "uf": "MT",
+    "valor": 373.62,
+    "variacao": null
+   },
+   {
+    "nome": "Vila Rica",
+    "uf": "MT",
+    "valor": 371.0,
+    "variacao": null
+   }
+  ]
+ }
+}
